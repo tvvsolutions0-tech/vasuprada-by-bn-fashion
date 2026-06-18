@@ -1,0 +1,6 @@
+{
+  "name": "VASUPRADA BY BN FASHION",
+  "description": "Luxury Women's Fashion & Lifestyle Brand based in Jaipur, India. Premium designer Kurtis, luxury Ethnic Wear, gorgeous Festive Dresses, and an exclusive Reseller Program.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
